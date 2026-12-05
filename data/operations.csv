@@ -1,0 +1,5 @@
+row_id,period,basis,product,tonnes,net_price_usd_t,material_usd_t,energy_usd_t,conversion_usd_t
+OPS-01,2026-05,Budget,HRC,1000,660,420,45,50
+OPS-02,2026-05,Budget,CRC,650,815,490,60,65
+OPS-03,2026-05,Actual,HRC,1260,620,430,58,54
+OPS-04,2026-05,Actual,CRC,660,790,500,72,69

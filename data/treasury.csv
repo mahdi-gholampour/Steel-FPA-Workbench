@@ -1,0 +1,2 @@
+row_id,period,currency,budget_fixed_usd,actual_fixed_usd,opening_cash_usd,opening_ar_usd,cash_floor_usd,order_id,order_product,delivery_date,order_tonnes,order_price_usd_t,order_cost_usd_t,cash_discount_pct,credit_days
+TR-01,2026-05,USD,142000,148000,550000,420000,150000,QUOTE-17,CRC,2026-05-22,200,800,600,8,30

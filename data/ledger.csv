@@ -1,0 +1,12 @@
+row_id,date,category,amount_usd
+CASH-01,2026-05-03,prior_ar_collection,160000
+CASH-02,2026-05-06,material_payment,280000
+CASH-03,2026-05-08,cash_sales,90000
+CASH-04,2026-05-12,energy_payment,145000
+CASH-05,2026-05-14,current_ar_collection,120000
+CASH-06,2026-05-18,material_payment,185000
+CASH-07,2026-05-20,cash_sales,110000
+CASH-08,2026-05-22,payroll_payment,210000
+CASH-09,2026-05-26,prior_ar_collection,130000
+CASH-10,2026-05-28,other_payment,125000
+CASH-11,2026-05-30,current_ar_collection,95000

@@ -1,0 +1,30 @@
+{
+  "data": "synthetic",
+  "browser": "156.0.8078.79",
+  "headless_desktop": {
+    "width": 1440,
+    "height": 1000
+  },
+  "mobile_layout_checked": {
+    "width": 390,
+    "height": 844
+  },
+  "dataset_sha256": "1596bea1f3646e14b042fc23d7c5fdebcab5293b8c49a1b788e5bee2ff25564b",
+  "default_recommendation": "cash",
+  "default_credit_minimum_cash": "90000.00",
+  "default_credit_headroom": "-60000.00",
+  "same_day_credit_minimum_cash": "250000.00",
+  "same_day_recommendation": "credit",
+  "saved_decision": "cash",
+  "saved_decision_rationale": "Choose payment on delivery to keep May cash above the policy floor.",
+  "unapplied_assumptions_blocked": [
+    "desktop",
+    "mobile",
+    "javascript disabled"
+  ],
+  "duplicate_after_reload_reused_record": [
+    "desktop",
+    "mobile"
+  ],
+  "console_errors": []
+}
