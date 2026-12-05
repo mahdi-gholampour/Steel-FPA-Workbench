@@ -21,7 +21,7 @@ The general-purpose driver set groups costs and comes with reporting conventions
 - **OpenVariance / Carson Jones** supplied the vendored Shapley attribution and money helpers.
 - **ChatGPT Work** supported scope matching, source and license review, verification of the worked financial case and preparation of the release review.
 - **Codex** implemented the workbench, synthetic fixtures, documents and tests, then added repeatable browser verification and CI.
-- **Mohammad Mahdi Gholampour** supplied the final strategy, defined the delivery constraints and independently reviewed the GitHub implementation and initial CI. The owner controls the release decision.
+- **Mohammad Mahdi Gholampour** supplied the final strategy and defined the delivery constraints. The owner controls the release decision. Work/Codex performed the browser demonstrations and export comparison linked from the README.
 
 ## Publication boundary
 
