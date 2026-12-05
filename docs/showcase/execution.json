@@ -1,0 +1,34 @@
+{
+  "browser": "159.0.8154.6",
+  "runs": [
+    {
+      "width": 1280,
+      "checks": [
+        "monthly inputs and profit readout",
+        "30-day terms cash-floor breach",
+        "same-day recalculation",
+        "both calculation exports",
+        "no page-level horizontal overflow"
+      ],
+      "before_sha256": "3edc5bcdd0cb02902522ea50b8bec91da6c3a5b88b990e98ccd2354fba1e8d62",
+      "after_sha256": "fff88e3a7d5cfde79d33524ee9403aec460e2600847bb440de0a1972c880a72d"
+    },
+    {
+      "width": 390,
+      "checks": [
+        "monthly inputs and profit readout",
+        "30-day terms cash-floor breach",
+        "same-day recalculation",
+        "both calculation exports",
+        "no page-level horizontal overflow"
+      ],
+      "before_sha256": "3edc5bcdd0cb02902522ea50b8bec91da6c3a5b88b990e98ccd2354fba1e8d62",
+      "after_sha256": "fff88e3a7d5cfde79d33524ee9403aec460e2600847bb440de0a1972c880a72d"
+    }
+  ],
+  "fixture_file_sha256": {
+    "treasury.csv": "163a5fb5377872a1c9b8ffcebcfe478f201c0114092737be6c763ee6b3edebd1",
+    "operations.csv": "0b6866551d4c502d617a2482127079fbbcb592186448d72470ba1ab1963bd49e",
+    "ledger.csv": "d74972b715a9ade814516d208dd70aa1e3db78b2dedfded3f56ead978de47431"
+  }
+}
